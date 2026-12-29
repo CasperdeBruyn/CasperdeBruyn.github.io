@@ -5,40 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Casper de Bruyn | Spatial Experience Designer & Physical Craftsman</title>
   <meta name="description" content="Portfolio of Casper de Bruyn: Bridging the gap between analog woodworking, tactile craftsmanship, and immersive digital experiences.">
-  
-  <!-- Typography: Inter for readability, JetBrains Mono for the Tech/Sci-Fi feel -->
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="style.css?v=1794962859">
-  <!-- Favicon uses the small logo version -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=20261229b">
   <link rel="icon" type="image/jpeg" href="assets/images/site_header_logo-01.jpg">
 </head>
 <body class="dark-workshop">
 
-  <!-- Atmospheric Layers -->
   <div class="noise-overlay" aria-hidden="true"></div>
   <div class="vignette-overlay" aria-hidden="true"></div>
 
-  <!-- Global Header -->
   <header class="main-header">
     <div class="header-container container">
       <div class="header-logo-group">
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
         <a href="#hero" class="logo-wrapper">
-          <img src="assets/images/site_header_logo-01.jpg" alt="CDB Logo" class="logo-img" style="object-fit: contain; mix-blend-mode: screen;">
+          <img src="assets/images/site_header_logo-01.jpg" alt="CDB Logo" class="logo-img">
           <span class="brand-name">CASPER DE BRUYN</span>
         </a>
       </div>
 
-      <nav class="main-nav">
-          <ul class="nav-list">
-            <li><a href="#workbench" class="nav-link"><span class="nav-num">// 01</span> WORK</a></li>
-            <li><a href="#about" class="nav-link"><span class="nav-num">// 02</span> ABOUT</a></li>
-            <li><a href="#homelab" class="nav-link"><span class="nav-num">// 03</span> HOMELAB</a></li>
-            <li><a href="#contact" class="nav-link"><span class="nav-num">// 04</span> CONTACT</a></li>
-          </ul>
-        </nav>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#workbench" class="nav-link"><span class="nav-num">// 01</span> WORK</a></li>
+          <li><a href="#about" class="nav-link"><span class="nav-num">// 02</span> ABOUT</a></li>
+          <li><a href="#homelab" class="nav-link"><span class="nav-num">// 03</span> HOMELAB</a></li>
+          <li><a href="#contact" class="nav-link"><span class="nav-num">// 04</span> CONTACT</a></li>
+        </ul>
+      </nav>
 
       <div class="social-cluster">
         <a href="https://www.instagram.com/cdb.creative/" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">
@@ -52,7 +53,6 @@
   </header>
 
   <main>
-    <!-- Hero Section: The Maker's Terminal -->
     <section id="hero" class="hero-section container">
       <div class="hero-content">
         <div class="status-badge"><span class="pulse"></span> SYSTEM ACTIVE // CDB_ARCHIVE_<span class="live-archive-year">2026</span></div>
@@ -65,184 +65,195 @@
       </div>
     </section>
 
-    <!-- Section 01: The Portfolio Dossier (12 Projects Grid) -->
     <section id="workbench" class="workbench-section container">
       <div class="section-header">
         <h2 class="section-title"><span class="accent">// 01</span> THE PORTFOLIO DOSSIER</h2>
         <div class="terminal-line"></div>
       </div>
-      
+
       <div class="project-grid">
-        <!-- 1. Generation Plastic Soup -->
         <article class="project-card" data-project="diy-royal-system">
-                    <div class="card-image">
-                        <img src="assets/images/site_header_logo-01.jpg" alt="DIY Royal System Wall Unit" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// IN PROGRESS — FURNITURE DESIGN</span>
-                        <h3>DIY Royal System Wall Unit</h3>
-                        <p>Custom mid-century modern modular wall unit and floating bench engineered with concealed French cleats.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="linux-ai-homelab">
-                    <div class="card-image">
-                        <img src="assets/images/site_header_logo-01.jpg" alt="Linux AI Homelab & Agent Team" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// ACTIVE SYSTEM — AI HOMELAB</span>
-                        <h3>Linux AI Homelab & Agent Team</h3>
-                        <p>Self-hosted Ubuntu server orchestrating multi-LLM routing via OmniRoute, Home Assistant, and autonomous coding bots.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="vr-learning-lab">
-                    <div class="card-image">
-                        <img src="assets/images/site_header_logo-01.jpg" alt="Internship: VR Learning Lab" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// XR & SPATIAL DESIGN</span>
-                        <h3>Internship: VR Learning Lab</h3>
-                        <p>Prototyping and developing interactive virtual reality learning environments and spatial user interfaces.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="generation-plastic-soup">
-                    <div class="card-image">
-                        <img src="assets/images/generation-plastic-soup_01_hero.jpg" alt="Generation Plastic Soup" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// GAME DESIGN & EU GAME JAM</span>
-                        <h3>Generation Plastic Soup</h3>
-                        <p>Strategic board & hybrid game created during the EPIC-WE Game Jam addressing ocean pollution across generations.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="zeefdrukken">
-                    <div class="card-image">
-                        <img src="assets/images/zeefdrukken_01_hero.jpg" alt="Screen Printing Studio" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// GRAPHIC & TEXTILE CRAFT</span>
-                        <h3>Screen Printing Studio</h3>
-                        <p>Hand-pulled screen prints, custom apparel graphics, and tactile ink experiments on fabric and paper.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="samen-spelen">
-                    <div class="card-image">
-                        <img src="assets/images/samen-spelen_01_hero.jpg" alt="Playing Together (Samen Spelen)" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// INTERACTIVE INSTALLATION</span>
-                        <h3>Playing Together (Samen Spelen)</h3>
-                        <p>Interactive spatial installation designed to spark spontaneous collaboration and playful human connection.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="grijpmachine">
-                    <div class="card-image">
-                        <img src="assets/images/grijpmachine_01_hero.jpg" alt="The Claw Machine (Grijpmachine)" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// ARDUINO & MECHATRONICS</span>
-                        <h3>The Claw Machine (Grijpmachine)</h3>
-                        <p>Custom-built physical arcade claw machine powered by Arduino microcontrollers, stepper motors, and custom circuitry.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="kodak">
-                    <div class="card-image">
-                        <img src="assets/images/kodak_01_hero.jpg" alt="Kodak Retro Campaign" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// BRANDING & VISUAL IDENTITY</span>
-                        <h3>Kodak Retro Campaign</h3>
-                        <p>Nostalgic analog photography campaign and bold typographic poster series celebrating classic Kodak film heritage.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="bomby-bird">
-                    <div class="card-image">
-                        <img src="assets/images/bomby-bird_01_hero.jpg" alt="Bomby Bird" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// CUSTOM ARCADE HARDWARE</span>
-                        <h3>Bomby Bird</h3>
-                        <p>Fast-paced physical-digital arcade game combining custom hardware controls with retro pixel-art gameplay.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="picknicken-met-sophie">
-                    <div class="card-image">
-                        <img src="assets/images/picknicken-met-sophie_01_hero.jpg" alt="Picnic with Sophie" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// VISUAL STORYTELLING</span>
-                        <h3>Picnic with Sophie</h3>
-                        <p>Atmospheric narrative design and playful visual storytelling project built around an interactive picnic experience.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="osrs-kerstposter">
-                    <div class="card-image">
-                        <img src="assets/images/osrs-kerstposter_01_hero.jpg" alt="OSRS Christmas Poster" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// COMMUNITY & ILLUSTRATION</span>
-                        <h3>OSRS Christmas Poster</h3>
-                        <p>Bespoke illustrated holiday poster and event artwork created for an international Old School RuneScape gaming clan.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="de-grinch-sloopt-de-kerstboom">
-                    <div class="card-image">
-                        <img src="assets/images/de-grinch-sloopt-de-kerstboom_01_hero.jpg" alt="The Grinch Wrecks the Tree" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// IMMERSIVE SCENOGRAPHY</span>
-                        <h3>The Grinch Wrecks the Tree</h3>
-                        <p>Theatrical holiday installation and spatial storytelling piece pulling visitors straight into an absurd festive scene.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="vechtclub-xl">
-                    <div class="card-image">
-                        <img src="assets/images/vechtclub-xl_01_hero.jpg" alt="Vechtclub XL" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// CREATIVE COMMUNITY EVENT</span>
-                        <h3>Vechtclub XL</h3>
-                        <p>Visual campaign, spatial branding, and interactive wayfinding for Utrecht's flagship creative makers collective.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="hu-begeleidt">
-                    <div class="card-image">
-                        <img src="assets/images/hu-begeleidt_01_hero.jpg" alt="HU Student Guidance" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// UX & SERVICE DESIGN</span>
-                        <h3>HU Student Guidance</h3>
-                        <p>Human-centered UX research and visual communication toolkit improving student guidance at Hogeschool Utrecht.</p>
-                    </div>
-                </article>
-                <article class="project-card" data-project="school-projecten">
-                    <div class="card-image">
-                        <img src="assets/images/school-projecten_06_item06.jpg" alt="Then Right Here! (Dan maar hier!)" loading="lazy">
-                        <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
-                    </div>
-                    <div class="card-content">
-                        <span class="card-tag">// CMD DESIGN ARCHIVE</span>
-                        <h3>Then Right Here! (Dan maar hier!)</h3>
-                        <p>Curated collection of Communication & Multimedia Design prototypes, visual experiments, and interactive media.</p>
-                    </div>
-                </article>
+          <div class="card-image">
+            <img src="assets/images/site_header_logo-01.jpg" alt="DIY Royal System Wall Unit" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// IN PROGRESS — FURNITURE DESIGN</span>
+            <h3>DIY Royal System Wall Unit</h3>
+            <p>Custom mid-century modern modular wall unit and floating bench engineered with concealed French cleats.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="linux-ai-homelab">
+          <div class="card-image">
+            <img src="assets/images/site_header_logo-01.jpg" alt="Linux AI Homelab & Agent Team" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// ACTIVE SYSTEM — AI HOMELAB</span>
+            <h3>Linux AI Homelab & Agent Team</h3>
+            <p>Self-hosted Ubuntu server orchestrating multi-LLM routing via OmniRoute, Home Assistant, and Discord automation.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="vr-learning-lab">
+          <div class="card-image">
+            <img src="assets/images/site_header_logo-01.jpg" alt="Internship: VR Learning Lab" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// XR & SPATIAL DESIGN</span>
+            <h3>Internship: VR Learning Lab</h3>
+            <p>Prototyping and developing interactive virtual reality learning environments and spatial user interfaces.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="generation-plastic-soup">
+          <div class="card-image">
+            <img src="assets/images/generation-plastic-soup_01_hero.jpg" alt="Generation Plastic Soup" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// 2025 — GAME JAM</span>
+            <h3>Generation Plastic Soup</h3>
+            <p>EU values & rising sea levels game created during the EPIC-WE Game Jam: profit versus a cleaner ocean.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="zeefdrukken">
+          <div class="card-image">
+            <img src="assets/images/zeefdrukken_01_hero.jpg" alt="Street Fresh" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2023–2024</span>
+            <h3>Street Fresh</h3>
+            <p>On-demand T-shirt subscription startup concept combining hand screen-printing with zero dead stock.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="samen-spelen">
+          <div class="card-image">
+            <img src="assets/images/samen-spelen_01_hero.jpg" alt="Samen Spelen" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2023–2024</span>
+            <h3>Samen Spelen</h3>
+            <p>Interactive braille playground game designed to spark parent conversations and highlight inclusive play.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="grijpmachine">
+          <div class="card-image">
+            <img src="assets/images/grijpmachine_01_hero.jpg" alt="Grijpmachine — Lucky Grapple" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// DIY — 2023–2024</span>
+            <h3>Grijpmachine (Lucky Grapple)</h3>
+            <p>Hand-built wooden claw machine powered by custom syringe controls to turn grabbing snacks into an expo game.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="kodak">
+          <div class="card-image">
+            <img src="assets/images/kodak_01_hero.jpg" alt="Kodak Rebranding Concept" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2023–2024</span>
+            <h3>Kodak</h3>
+            <p>Retro-inspired conceptual rebranding campaign championing analog photography and a "Screenfree" lifestyle.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="bomby-bird">
+          <div class="card-image">
+            <img src="assets/images/bomby-bird_01_hero.jpg" alt="Bomby Bird" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CODING & DESIGN — 2023–2024</span>
+            <h3>Bomby Bird</h3>
+            <p>Personal coding project reimagining Flappy Bird with custom 2D and 3D flying-bomb character art.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="picknicken-met-sophie">
+          <div class="card-image">
+            <img src="assets/images/picknicken-met-sophie_01_hero.jpg" alt="Picknicken met Sophie" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2023–2024</span>
+            <h3>Picknicken met Sophie</h3>
+            <p>Visual concept, hand-drawn line-art exploration, and physical cookbook mockup crafted for a real client.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="osrs-kerstposter">
+          <div class="card-image">
+            <img src="assets/images/osrs-kerstposter_01_hero.jpg" alt="OSRS Kerst" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// COMMUNITY — OLDSCHOOL CHRISTMAS</span>
+            <h3>OSRS Kerst</h3>
+            <p>Custom low-poly Christmas poster designed to celebrate the holidays with a 500+ member OSRS gaming clan.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="de-grinch-sloopt-de-kerstboom">
+          <div class="card-image">
+            <img src="assets/images/de-grinch-sloopt-de-kerstboom_01_hero.jpg" alt="De Grinch sloopt de kerstboom" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// RAPID PROTOTYPING — TABLETOP GAME</span>
+            <h3>De Grinch sloopt de kerstboom</h3>
+            <p>Chaotic holiday tabletop game built and playtested in one week with DIY popsicle-stick catapults and a 3D tree.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="vechtclub-xl">
+          <div class="card-image">
+            <img src="assets/images/vechtclub-xl_01_hero.jpg" alt="Vechtclub XL" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2023–2024</span>
+            <h3>Vechtclub XL</h3>
+            <p>Interactive digital floorplan and physical swap spot (ruilhok) designed to connect Utrecht's creative makers.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="hu-begeleidt">
+          <div class="card-image">
+            <img src="assets/images/hu-begeleidt_01_hero.jpg" alt="HU Begeleidt" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2022–2023</span>
+            <h3>HU Begeleidt</h3>
+            <p>Interactive hallway mood trackers, mascot design, and live faculty dashboard for Hogeschool Utrecht student support.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-project="school-projecten">
+          <div class="card-image">
+            <img src="assets/images/school-projecten_06_item06.jpg" alt="Dan maar hier!" loading="lazy">
+            <div class="card-overlay"><span class="view-btn">OPEN DOSSIER</span></div>
+          </div>
+          <div class="card-content">
+            <span class="card-tag">// CONCEPT — 2022–2023</span>
+            <h3>Dan maar hier!</h3>
+            <p>Satirical guerrilla campaign placing real-estate "For Sale" posters on trees, bus stops, and trash bins.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- Section 02: About Me (Split Screen) -->
     <section id="about" class="about-section container">
       <div class="about-grid">
         <div class="about-visual">
@@ -256,7 +267,7 @@
           <div class="storytelling">
             <p>Welcome to my digital chaos. I'm <strong>Casper (Delft, '97)</strong>, a CMD student at Hogeschool Utrecht with a background that started in the physical world of woodworking, electricity, and horticulture.</p>
             <p>I combine a practical maker-mindset with digital design. Whether it's crafting custom furniture inspired by <em>Poul Cadovius</em>, building smart home integrations, or operating my own <strong>Linux AI Homelab</strong>, I love crafting just as much behind my laptop as I do in the workshop.</p>
-            <p>Beyond design, I run gaming communities (150+ members) and explore hands-on skills like screen-printing, goldsmithing, and set decoration. My mission? To create immersive experiences that pull people out of reality.</p>
+            <p>Beyond design, I run gaming communities (500+ members) and explore hands-on skills like screen-printing, goldsmithing, and set decoration. My mission? To create immersive experiences that pull people out of reality.</p>
           </div>
           <ul class="system-specs">
             <li><span class="spec-label">LOCATION:</span> Delft / Utrecht, NL</li>
@@ -267,8 +278,8 @@
       </div>
     </section>
 
-        <section id="homelab" class="about-section container homelab-framed-section">
-      <div class="about-container homelab-frame-grid">
+    <section id="homelab" class="about-section container homelab-framed-section">
+      <div class="homelab-frame-grid">
         <div class="about-visual homelab-blueprint-frame">
           <div class="hl-frame-box">
             <div class="hl-frame-header">
@@ -283,26 +294,26 @@
                 <small>Docker • Portainer • AdGuard DNS</small>
               </div>
               <div class="hl-connector-line"><span></span></div>
-              <div class="hl-node-box active" data-info="OmniRoute AI Gateway (:20128) — dynamically routing prompts across Gemini, Groq 120B & DeepSeek.">
+              <div class="hl-node-box active" data-info="OmniRoute AI Gateway (:20128) — dynamically routing prompts across Gemini, Groq & DeepSeek.">
                 <span class="hl-node-code">02 // NEURAL ROUTER</span>
                 <strong>OmniRoute AI Gateway</strong>
                 <small>Multi-LLM Failover • Auto-Probing</small>
               </div>
               <div class="hl-connector-line"><span></span></div>
-              <div class="hl-node-box" data-info="Home Assistant (:8123) & Flask Brain (:8090) — controlling Nefit heating, Shelly ventilation & Discord agents.">
+              <div class="hl-node-box" data-info="Home Assistant (:8123) & Flask Dashboard (:8090) — controlling Nefit heating, Shelly ventilation & Discord bot.">
                 <span class="hl-node-code">03 // AUTOMATION</span>
-                <strong>Home Assistant & Agent Team</strong>
-                <small>IoT Telemetry • 6-Agent Pipeline</small>
+                <strong>Home Assistant & Discord Bot</strong>
+                <small>IoT Telemetry • Smart Home & AI Assistant</small>
               </div>
             </div>
+            <div id="hl-node-readout" class="hl-frame-footer">> OmniRoute AI Gateway (:20128) — dynamically routing prompts across Gemini, Groq & DeepSeek.</div>
           </div>
         </div>
 
         <div class="about-text homelab-text-col">
-          <span class="section-tag" style="color:#C87D4B;font-family:monospace;letter-spacing:0.12em;display:block;margin-bottom:0.6rem;">// 03 AI HOMELAB</span>
-          <h2 class="section-title" style="margin-top:0;">THE SELF-HOSTED NEURAL LAB</h2>
+          <h2 class="section-title"><span class="accent">// 03</span> THE SELF-HOSTED NEURAL LAB</h2>
           <p>Behind my design work runs a dedicated Linux homelab in Delft. Instead of relying on black-box cloud tools, I wired up my own self-hosted infrastructure from scratch—turning an Ubuntu machine into an always-on automation and AI sandbox.</p>
-          <p>From network-wide AdGuard DNS sinkholing and smart climate/ventilation relays in Home Assistant to an autonomous multi-agent Discord coding pipeline powered by OmniRoute, this lab is where I test how far local AI and smart spaces can be pushed.</p>
+          <p>From network-wide AdGuard DNS sinkholing and smart climate/ventilation relays in Home Assistant to a custom Discord AI assistant powered by OmniRoute, this lab is where I test how far local AI and smart spaces can be pushed.</p>
           <div class="about-meta homelab-meta-row">
             <div class="meta-item">
               <span class="meta-label">GATEWAY:</span>
@@ -313,8 +324,8 @@
               <span class="meta-value">Home Assistant & Shelly IoT</span>
             </div>
             <div class="meta-item">
-              <span class="meta-label">PIPELINE:</span>
-              <span class="meta-value">6 Autonomous Discord Agents</span>
+              <span class="meta-label">INTERFACE:</span>
+              <span class="meta-value">Flask Dashboard & Discord Bot</span>
             </div>
           </div>
         </div>
@@ -327,7 +338,12 @@
         <p>Send a data packet to my terminal. I usually respond within 48 hours.</p>
       </div>
       <div class="contact-container">
-        <form id="transmission-form" action="https://formspree.io/f/xpovwzra" method="POST" class="scifi-form">
+        <form id="transmission-form" action="https://formsubmit.co/casper.debruyn@hotmail.com" method="POST" class="scifi-form">
+          <input type="hidden" name="_subject" id="form-subject" value="Contact Request Portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
           <div class="form-row">
             <div class="form-group">
               <label for="name">IDENTIFIER</label>
@@ -342,23 +358,22 @@
             <label for="message">DATA_PACKET</label>
             <textarea id="message" name="message" rows="5" placeholder="WHAT'S ON YOUR MIND?" required></textarea>
           </div>
-          <!-- Hidden email routing notice -->
-          <input type="hidden" name="_to" value="casper.debruyn@hotmail.com">
-          <button type="submit" class="submit-btn">EXECUTE TRANSMISSION</button>
+          <button type="submit" class="submit-btn" id="submit-btn">EXECUTE TRANSMISSION</button>
+          <div id="form-error" class="form-error-msg" role="alert" aria-live="polite"></div>
         </form>
-        <div id="form-success" class="hidden-message">
+        <div id="form-success" class="hidden-message" aria-live="polite">
           <h3>// TRANSMISSION_RECEIVED // MESSAGE SENT SUCCESSFULLY</h3>
-          <p>I hope to be in touch with you, within two working days!</p>
+          <p>Thanks for reaching out — I'll get back to you within two working days.</p>
+          <button type="button" id="send-another-btn" class="reset-form-btn">SEND ANOTHER PACKET</button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Global Footer -->
   <footer class="main-footer">
     <div class="footer-container container">
       <div class="footer-left">
-        <p>© 2026 CASPER DE BRUYN // ALL RIGHTS RESERVED</p>
+        <p>© <span class="live-archive-year">2026</span> CASPER DE BRUYN // ALL RIGHTS RESERVED</p>
       </div>
       <div class="footer-center">
         <p class="homelab-status">SYSTEM_STATUS: OPERATIONAL | NODE: HOMELAB_01</p>
@@ -369,18 +384,29 @@
     </div>
   </footer>
 
-  <!-- Immersive Modal Pop-up System -->
   <div id="project-modal" class="modal-overlay" aria-hidden="true">
-      <div class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-        <button type="button" class="modal-close-btn" id="modal-close" aria-label="Close modal">[X] ESC</button>
+    <button type="button" class="dossier-side-arrow dossier-side-prev" id="dossier-prev-side" aria-label="Previous project">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+
+    <div class="modal-window" id="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-top-bar">
+        <div class="modal-dossier-index" id="dossier-position">DOSSIER 01 / 15</div>
+        <button type="button" class="modal-close-btn" id="modal-close" aria-label="Close dossier">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div class="modal-content-track" id="modal-content-track">
         <div class="modal-split-layout">
           <div class="modal-left-text">
             <span class="card-tag" id="modal-tag">// PROJECT DOSSIER</span>
             <h2 id="modal-title">Project Title</h2>
             <div id="modal-desc" class="modal-description"></div>
+            <div id="modal-links" class="modal-links"></div>
           </div>
           <div class="modal-right-carousel">
-            <div class="carousel-stage">
+            <div class="carousel-stage" id="carousel-stage">
               <img id="carousel-main-img" src="assets/images/site_header_logo-01.jpg" alt="Project image">
             </div>
             <div class="carousel-controls">
@@ -392,177 +418,31 @@
           </div>
         </div>
       </div>
+
+      <div class="dossier-bottom-nav">
+        <button type="button" class="dossier-nav-btn" id="dossier-prev">
+          <span class="dossier-arrow">‹</span>
+          <span class="dossier-nav-meta">
+            <small>PREVIOUS DOSSIER</small>
+            <strong id="dossier-prev-title">Previous</strong>
+          </span>
+        </button>
+        <span class="swipe-hint">SWIPE OR USE ‹ › TO SWITCH PROJECTS</span>
+        <button type="button" class="dossier-nav-btn dossier-nav-next" id="dossier-next">
+          <span class="dossier-nav-meta">
+            <small>NEXT DOSSIER</small>
+            <strong id="dossier-next-title">Next</strong>
+          </span>
+          <span class="dossier-arrow">›</span>
+        </button>
+      </div>
     </div>
-    <script src="script.js?v=1794962859"></script>
+
+    <button type="button" class="dossier-side-arrow dossier-side-next" id="dossier-next-side" aria-label="Next project">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+
+  <script src="script.js?v=20261229b"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

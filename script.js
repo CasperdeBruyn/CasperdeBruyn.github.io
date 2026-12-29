@@ -1,34 +1,71 @@
-// === CASPER DE BRUYN — COMPLETE INTERACTIVE PORTFOLIO ENGINE ===
+// === CASPER DE BRUYN — INTERACTIVE PORTFOLIO ENGINE ===
 const PROJECT_DOSSIERS = {
   "diy-royal-system": {
-    "title": "DIY Royal System Wall Unit",
-    "tag": "// IN PROGRESS \u2014 FURNITURE DESIGN",
-    "desc": "Inspired by Poul Cadovius' iconic 1948 Royal System, I am designing and fabricating a custom modular mid-century modern wall unit and floating bench.\n\nBuilt from 18mm birch and falcata multiplex with precision 53-degree angled cuts, internal structural framing, and concealed French cleat wall mounts, this project bridges parametric digital planning with hands-on woodworking.",
-    "images": [
-      "assets/images/site_header_logo-01.jpg"
-    ]
+    title: "DIY Royal System Wall Unit",
+    tag: "// IN PROGRESS — FURNITURE DESIGN",
+    sections: [
+      {
+        heading: "The Project",
+        body: "Inspired by Poul Cadovius' iconic 1948 Royal System, I am designing and fabricating a custom modular mid-century modern wall unit and floating bench."
+      },
+      {
+        heading: "Build & Engineering",
+        body: "Built from 18mm birch and falcata multiplex with precision angled cuts, internal structural framing, and concealed French cleat wall mounts, this project bridges parametric digital planning with hands-on woodworking."
+      }
+    ],
+    images: ["assets/images/site_header_logo-01.jpg"]
   },
   "linux-ai-homelab": {
-    "title": "Linux AI Homelab & Autonomous Agent Team",
-    "tag": "// ACTIVE SYSTEM \u2014 AI HOMELAB",
-    "desc": "My self-hosted Ubuntu Linux server in Delft acts as the neural backbone for both my smart home and development workflow.\n\nIt runs OmniRoute on port :20128 to balance requests across multiple LLMs with automatic latency probing, Home Assistant for climate and Shelly ventilation automation, AdGuard DNS sinkholing, and the autonomous 6-agent Discord coding pipeline.",
-    "images": [
-      "assets/images/site_header_logo-01.jpg"
-    ]
+    title: "Linux AI Homelab & Agent Team",
+    tag: "// ACTIVE SYSTEM — AI HOMELAB",
+    sections: [
+      {
+        heading: "The System",
+        body: "My self-hosted Ubuntu Linux server in Delft acts as the neural backbone for both my smart home and personal development workflow."
+      },
+      {
+        heading: "Architecture",
+        body: "It runs OmniRoute on port :20128 to route prompts across multiple LLMs, Home Assistant for climate and Shelly ventilation automation, AdGuard DNS sinkholing, a custom Flask dashboard, and my Discord AI assistant."
+      }
+    ],
+    images: ["assets/images/site_header_logo-01.jpg"]
   },
   "vr-learning-lab": {
-    "title": "Internship: VR Learning Lab",
-    "tag": "// XR & SPATIAL DESIGN",
-    "desc": "During my internship at VR Learning Lab, I designed, prototyped, and user-tested immersive Virtual Reality learning experiences.\n\nFocusing on intuitive spatial interaction, physical comfort in VR, and visual storytelling, I translated educational challenges into engaging 3D environments.",
-    "images": [
-      "assets/images/site_header_logo-01.jpg"
-    ]
+    title: "Internship: VR Learning Lab",
+    tag: "// XR & SPATIAL DESIGN",
+    sections: [
+      {
+        heading: "The Internship",
+        body: "During my internship at VR Learning Lab, I designed, prototyped, and user-tested immersive Virtual Reality learning experiences."
+      },
+      {
+        heading: "Focus",
+        body: "Focusing on intuitive spatial interaction, physical comfort in VR, and visual storytelling, I translated educational challenges into engaging 3D environments."
+      }
+    ],
+    images: ["assets/images/site_header_logo-01.jpg"]
   },
   "generation-plastic-soup": {
-    "title": "Generation Plastic Soup",
-    "tag": "// GAME DESIGN & EU GAME JAM",
-    "desc": "Created during an intensive Game Jam organized by EPIC-WE, Sound & Vision (Beeld & Geluid), HvA, and Dropstuff.nl, Generation Plastic Soup explores European values through the lens of rising sea levels.\n\nIt pits the older generation\u2014focused on short-term industrial profit\u2014against a new generation fighting to clean up the oceans. I designed all physical game pieces and playing cards while co-developing the core game mechanics.",
-    "images": [
+    title: "Generation Plastic Soup",
+    tag: "// 2025 — GAME JAM",
+    sections: [
+      {
+        heading: "The Project",
+        body: "During a Game Jam organized by EPIC-WE, Beeld & Geluid, HvA, and Dropstuff.nl, our team created a game to raise awareness about EU values, centered around the theme of rising sea levels."
+      },
+      {
+        heading: "My Role",
+        body: "I was responsible for designing the game pieces and playing cards, while the core concept and user interface were developed collaboratively as a team."
+      },
+      {
+        heading: "The Game Idea",
+        body: "It's a battle between the old and the new generation: profit versus a cleaner ocean. The older generation focuses on financial gain, driving further pollution of the waters, while the new generation fights to clean up the ocean for a better future.\n\nWho will win this battle—and can we still change the future? Check out the game for yourself on our itch.io page below."
+      }
+    ],
+    links: [
+      { label: "PLAY ON ITCH.IO ↗", url: "https://maartengroen.itch.io/hil-gj4-team-2" }
+    ],
+    images: [
       "assets/images/generation-plastic-soup_01_hero.jpg",
       "assets/images/generation-plastic-soup_02_item02.jpg",
       "assets/images/generation-plastic-soup_03_item03.jpg",
@@ -40,10 +77,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "zeefdrukken": {
-    "title": "Screen Printing Studio (Zeefdrukken)",
-    "tag": "// GRAPHIC & TEXTILE CRAFT",
-    "desc": "A hands-on exploration of traditional screen printing\u2014from exposing custom stencil meshes with UV light to pulling layered graphic prints by hand on heavy cotton textiles and poster stock.\n\nCombining digital vector illustration with the raw texture of physical ink, every print carries its own tactile character.",
-    "images": [
+    title: "Street Fresh",
+    tag: "// CONCEPT — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "During a project week, our team was tasked with building a concept for a brand-new startup business from the ground up."
+      },
+      {
+        heading: "My Role",
+        body: "My role combined physical crafting with strategic design: I screen-printed the physical T-shirts, created the graphic design for one of the shirts, and helped shape the overall business model."
+      },
+      {
+        heading: "The Concept",
+        body: "We developed a subscription service for uniquely designed T-shirts. Every month, a new exclusive design is presented to subscribers before a single shirt is printed.\n\nCustomers always have the freedom to opt in for that month's drop or skip it. Through this on-demand, user-choice model, Street Fresh actively combats overproduction and eliminates dead stock."
+      }
+    ],
+    images: [
       "assets/images/zeefdrukken_01_hero.jpg",
       "assets/images/zeefdrukken_02_item02.jpg",
       "assets/images/zeefdrukken_03_item03.jpg",
@@ -59,10 +109,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "samen-spelen": {
-    "title": "Playing Together (Samen Spelen)",
-    "tag": "// INTERACTIVE INSTALLATION",
-    "desc": "An interactive public space installation designed to break social barriers and get strangers collaborating through play.\n\nBy combining tactile physical triggers with visual and spatial feedback, the installation turns passersby into active co-players.",
-    "images": [
+    title: "Samen Spelen",
+    tag: "// CONCEPT — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "For the organization \"Samen Spelen\" (Playing Together), our team designed a braille-based concept game for use in public playgrounds."
+      },
+      {
+        heading: "My Role",
+        body: "I was responsible for designing the physical game pieces and game board, researching braille typography, and shaping the overall user interaction."
+      },
+      {
+        heading: "The Concept",
+        body: "Our main challenge was to spark conversations between parents at the playground and raise awareness that the space is fully accessible for children with disabilities.\n\nOur solution is an interactive braille game: children learn a new skill in a playful, informative way while naturally involving their parents—creating an organic icebreaker that makes it easier for parents to connect and start talking."
+      }
+    ],
+    images: [
       "assets/images/samen-spelen_01_hero.jpg",
       "assets/images/samen-spelen_02_item02.jpg",
       "assets/images/samen-spelen_03_item03.jpg",
@@ -70,10 +133,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "grijpmachine": {
-    "title": "The Claw Machine (Grijpmachine)",
-    "tag": "// ARDUINO & MECHATRONICS",
-    "desc": "Built from the ground up: a fully functional arcade claw machine combining custom cabinetry, 3D-printed mechanical claw parts, stepper motors, and Arduino control logic.\n\nFrom wiring the limit switches and joystick gantry to programming the grab sequence, this project merges electrical engineering, code, and arcade nostalgia.",
-    "images": [
+    title: "Grijpmachine (Lucky Grapple)",
+    tag: "// DIY — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "For a DIY school project, I designed and built a fully functional physical claw machine—the \"Lucky Grapple\"—to distribute bags of chips during a school exhibition."
+      },
+      {
+        heading: "My Role",
+        body: "I handled the complete physical construction of the installation: woodworking for the arcade cabinet, designing and cutting the mechanical parts for the claw, and engineering a custom control system using syringes to operate the machine's movements."
+      },
+      {
+        heading: "The Concept",
+        body: "The goal was to transform an ordinary task—handing out snacks at an expo—into a playful, engaging experience. Instead of simply being handed a bag of chips, visitors operated the custom syringe controls to play the game and grab their own snack.\n\nThis installation reflects my passion for Immersive Design: uniting hands-on physical craftsmanship with interactive user experiences."
+      }
+    ],
+    images: [
       "assets/images/grijpmachine_01_hero.jpg",
       "assets/images/grijpmachine_02_item02.jpg",
       "assets/images/grijpmachine_03_item03.jpg",
@@ -95,10 +171,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "kodak": {
-    "title": "Kodak Retro Campaign",
-    "tag": "// BRANDING & VISUAL IDENTITY",
-    "desc": "A bold visual branding and poster design series celebrating Kodak's iconic analog photography heritage.\n\nUsing warm chromatic yellows, halftone grain textures, and Swiss-inspired typographic grids, the campaign captures the tangible magic of 35mm film in a digital era.",
-    "images": [
+    title: "Kodak",
+    tag: "// CONCEPT — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "For a school assignment, I was tasked with creating a conceptual rebranding campaign for an iconic brand—and chose to focus on Kodak."
+      },
+      {
+        heading: "My Role",
+        body: "I was responsible for the complete visual and conceptual direction of the campaign, including designing the posters, developing the retro-inspired visual identity, and writing the core slogans."
+      },
+      {
+        heading: "The Concept",
+        body: "The core message is clear: shoot more analog and rely less on smartphones. In a world where people experience life through a screen, this concept encourages putting digital devices away.\n\nThrough bold retro typography and contrasting illustrations—the classic analog camera versus the smartphone—the posters promote a \"Screenfree\" lifestyle: a call to embrace the tangible experience of analog photography and truly live in the moment."
+      }
+    ],
+    images: [
       "assets/images/kodak_01_hero.jpg",
       "assets/images/kodak_02_item02.jpg",
       "assets/images/kodak_03_item03.jpg",
@@ -110,10 +199,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "bomby-bird": {
-    "title": "Bomby Bird",
-    "tag": "// CUSTOM ARCADE HARDWARE",
-    "desc": "An explosive twist on classic arcade flyers: Bomby Bird pairs custom-built physical controller hardware with fast-paced 2D pixel gameplay.\n\nDesigned to test reflexes and bring friends together around a physical arcade setup.",
-    "images": [
+    title: "Bomby Bird",
+    tag: "// CODING & DESIGN — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "To get familiar with the world of coding, I created my own spin on the classic game Flappy Bird, which I named \"Bomby Bird.\""
+      },
+      {
+        heading: "My Role",
+        body: "For this personal learning project, I both wrote the code to understand the fundamentals of game mechanics and designed the custom digital illustrations and character models."
+      },
+      {
+        heading: "The Concept",
+        body: "The primary goal was educational—stepping out of my comfort zone to learn programming. Rather than settling for placeholder art, I gave the game its own visual identity with custom 2D and 3D illustrations of the main character: a flying bomb that might look familiar to retro gaming fans.\n\nEven though the original game files have been lost to time, these visual assets remain a great snapshot of my first steps into coding and game design."
+      }
+    ],
+    images: [
       "assets/images/bomby-bird_01_hero.jpg",
       "assets/images/bomby-bird_02_item02.jpg",
       "assets/images/bomby-bird_03_item03.jpg",
@@ -124,20 +226,46 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "picknicken-met-sophie": {
-    "title": "Picnic with Sophie",
-    "tag": "// VISUAL STORYTELLING",
-    "desc": "An atmospheric visual storytelling and experience design project centered around a narrative picnic setting.\n\nEvery prop, illustration, and visual cue was crafted to immerse participants in Sophie's story.",
-    "images": [
+    title: "Picknicken met Sophie",
+    tag: "// CONCEPT — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "For a school project commissioned by a real client, our team developed a visual concept and physical mockup for a cookbook titled \"Picknicken met Sophie\" (Picnicking with Sophie)."
+      },
+      {
+        heading: "My Role",
+        body: "My work spanned both the conceptual and physical phases: I explored and developed the initial concepts for the line-art illustrations and took the lead in crafting the final physical mockup of the book to present to the client."
+      },
+      {
+        heading: "The Concept",
+        body: "The client wanted a clear vision of the book's layout and illustration style before moving into full production.\n\nWe created a playful, approachable design with custom hand-drawn line-art and clean, readable typography. By crafting a physical cookbook mockup instead of presenting digital files alone, we gave the client a tangible feel for how ingredients, instructions, and illustrations come together on the page."
+      }
+    ],
+    images: [
       "assets/images/picknicken-met-sophie_01_hero.jpg",
       "assets/images/picknicken-met-sophie_02_item02.jpg",
       "assets/images/picknicken-met-sophie_03_item03.jpg"
     ]
   },
   "osrs-kerstposter": {
-    "title": "OSRS Christmas Poster",
-    "tag": "// COMMUNITY & ILLUSTRATION",
-    "desc": "Custom illustrated holiday poster designed for an international Old School RuneScape (OSRS) gaming community of 150+ active members.\n\nPacked with inside jokes, iconic boss raids, and festive character art to celebrate the clan's year-end events.",
-    "images": [
+    title: "OSRS Kerst",
+    tag: "// A TOUCH OF OLDSCHOOL CHRISTMAS",
+    sections: [
+      {
+        heading: "The Project",
+        body: "A festive, custom-designed Christmas poster created to celebrate the holidays with my Old School RuneScape (OSRS) gaming clan."
+      },
+      {
+        heading: "My Role",
+        body: "I was fully responsible for the visual design and composition: recreating the nostalgic low-poly aesthetic, building the wintery scenes, and designing the final layout for our community announcements."
+      },
+      {
+        heading: "The Concept",
+        body: "Managing a gaming community of over 500 members is all about bringing people together, and I wanted to create something special for the holiday season. The goal was promotional art that captured the iconic retro style of OSRS with a cozy festive twist.\n\nPlayful details—like the classic ducks wearing Santa hats in a winter landscape—added extra immersion and holiday spirit to our digital space, showing how I love using design to engage and entertain online communities."
+      }
+    ],
+    images: [
       "assets/images/osrs-kerstposter_01_hero.jpg",
       "assets/images/osrs-kerstposter_02_item02.jpg",
       "assets/images/osrs-kerstposter_03_item03.jpg",
@@ -145,10 +273,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "de-grinch-sloopt-de-kerstboom": {
-    "title": "The Grinch Wrecks the Tree",
-    "tag": "// IMMERSIVE SCENOGRAPHY",
-    "desc": "A tongue-in-cheek spatial installation where the Grinch literally crashes through the Christmas tree.\n\nBuilt to surprise visitors and transform a familiar room into an immersive, humorous crime scene.",
-    "images": [
+    title: "De Grinch sloopt de kerstboom",
+    tag: "// IT'S ALL A GAME — 1-WEEK PROTOTYPE",
+    sections: [
+      {
+        heading: "The Project",
+        body: "To kick off the holiday season, our team was challenged to conceptualize, build, and playtest a fully playable tabletop game prototype in just a single week."
+      },
+      {
+        heading: "My Role",
+        body: "During this rapid prototyping sprint, I focused heavily on hands-on creation—crafting the DIY catapults and physical Christmas tree, and laying out the rule sheets and scorecards."
+      },
+      {
+        heading: "The Concept",
+        body: "Inspired by the mechanics of \"Penguin Panic!\", we built a chaotic, interactive tabletop game: \"De Grinch sloopt de kerstboom\" (The Grinch Destroys the Christmas Tree).\n\nIn one week we built the complete experience from scratch: a tiered 3D Christmas tree, DIY popsicle-stick catapults, custom packaging, rule sheets, and scorecards. Players launch projectiles at the tree, and the ultimate loser has to wear a physical Grinch mask. The highlight was immediate playtesting—watching people gather around the table laughing proved that a strong, playful concept doesn't need months of polish to bring people together."
+      }
+    ],
+    images: [
       "assets/images/de-grinch-sloopt-de-kerstboom_01_hero.jpg",
       "assets/images/de-grinch-sloopt-de-kerstboom_02_item02.jpg",
       "assets/images/de-grinch-sloopt-de-kerstboom_03_item03.jpg",
@@ -159,10 +300,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "vechtclub-xl": {
-    "title": "Vechtclub XL",
-    "tag": "// CREATIVE COMMUNITY EVENT",
-    "desc": "Visual identity, event posters, and spatial wayfinding designed for Vechtclub XL\u2014Utrecht's thriving creative hub for makers, designers, and artisans.",
-    "images": [
+    title: "Vechtclub XL",
+    tag: "// CONCEPT — 2023–2024",
+    sections: [
+      {
+        heading: "The Project",
+        body: "Commissioned by Vechtclub XL, our team developed a concept to bring their community of creative entrepreneurs closer together."
+      },
+      {
+        heading: "My Role",
+        body: "I conducted the initial user research, designed the user interface (UI) for the interactive floorplan, and helped conceptualize the community solutions."
+      },
+      {
+        heading: "The Concept",
+        body: "Talking directly with tenants revealed two clear insights: people barely knew who else worked in the building, and standard networking events didn't appeal to them.\n\nTo solve the visibility problem, we designed a clickable interactive digital floorplan where tenants and visitors can search, navigate, and discover who is located where. Alongside the digital screen, we advised Vechtclub XL to introduce a physical \"swap spot\" (ruilhok)—a low-threshold space for sharing and trading items that sparks organic interaction far more naturally than forced networking."
+      }
+    ],
+    images: [
       "assets/images/vechtclub-xl_01_hero.jpg",
       "assets/images/vechtclub-xl_02_item02.jpg",
       "assets/images/vechtclub-xl_03_item03.jpg",
@@ -176,10 +330,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "hu-begeleidt": {
-    "title": "HU Student Guidance (HU Begeleidt)",
-    "tag": "// UX & SERVICE DESIGN",
-    "desc": "A human-centered service design and visual communication project for Hogeschool Utrecht.\n\nThrough student interviews, journey mapping, and iterative prototyping, we made student support services clearer and more accessible.",
-    "images": [
+    title: "HU Begeleidt",
+    tag: "// CONCEPT — 2022–2023",
+    sections: [
+      {
+        heading: "The Project",
+        body: "Commissioned by Hogeschool Utrecht, our team was tasked with increasing student awareness for \"HU Begeleidt\"—the university's student guidance and support service."
+      },
+      {
+        heading: "My Role",
+        body: "I designed the campaign mascot, created the visual assets for the mood tracker smileys, and developed the functional voting system powering the interactive screens."
+      },
+      {
+        heading: "The Concept",
+        body: "To make student support visible and approachable, we placed physical \"happiness meters\" (mood trackers) in the university hallways, backed by informative posters and visual nudges like colorful floor footprints guiding students to the screens.\n\nThe most impactful element was the live data loop: student input from the happiness meters updated a digital dashboard in the teachers' lounge in real time, giving faculty immediate insight into student well-being and stress levels and bridging the gap between students and support staff."
+      }
+    ],
+    images: [
       "assets/images/hu-begeleidt_01_hero.jpg",
       "assets/images/hu-begeleidt_02_item02.jpg",
       "assets/images/hu-begeleidt_03_item03.jpg",
@@ -200,10 +367,23 @@ const PROJECT_DOSSIERS = {
     ]
   },
   "school-projecten": {
-    "title": "Then Right Here! (Dan maar hier!)",
-    "tag": "// CMD DESIGN ARCHIVE",
-    "desc": "A curated archive of Communication & Multimedia Design (CMD) sprints, interactive prototypes, QR-linked installations, and visual experiments developed during my studies at Hogeschool Utrecht.",
-    "images": [
+    title: "Dan maar hier!",
+    tag: "// CONCEPT — 2022–2023",
+    sections: [
+      {
+        heading: "The Project",
+        body: "Inspired by an article from investigative journalism platform Follow the Money on the shifting housing market, our team developed a conceptual guerrilla campaign raising awareness about absurdly high housing prices."
+      },
+      {
+        heading: "My Role",
+        body: "I helped conceptualize the core message, illustrated the satirical line-art, and executed the physical guerrilla marketing out in the city."
+      },
+      {
+        heading: "The Concept",
+        body: "Titled \"#DANMAARHIER\" (If I can't afford a house, I'll just live here!), the campaign placed classic real-estate \"For Sale\" posters with humorous line-art in absurd public spots—a tree, a bus shelter, and a public trash bin.\n\nBy advertising unlivable spots like a trash can as a \"Room with a jacuzzi\" alongside a QR code, the guerrilla posters made passersby stop, laugh, and reflect on the harsh reality of the housing crisis."
+      }
+    ],
+    images: [
       "assets/images/school-projecten_01_hero.jpg",
       "assets/images/school-projecten_02_item02.jpg",
       "assets/images/school-projecten_03_item03.jpg",
@@ -216,316 +396,590 @@ const PROJECT_DOSSIERS = {
 };
 
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Live Archive Year (getFullYear)
-    const currentYear = new Date().getFullYear();
-    document.querySelectorAll('.live-archive-year, #live-archive-year').forEach(el => {
-        el.textContent = currentYear;
+  const currentYear = new Date().getFullYear();
+  document.querySelectorAll('.live-archive-year, #live-archive-year').forEach(el => {
+    el.textContent = currentYear;
+  });
+
+  // Mobile Dropdown Navigation
+  const menuBtn = document.getElementById('mobile-menu-btn');
+  const mainNav = document.getElementById('main-nav');
+  if (menuBtn && mainNav) {
+    const closeMenu = () => {
+      mainNav.classList.remove('open');
+      menuBtn.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    };
+    menuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const isOpen = mainNav.classList.toggle('open');
+      menuBtn.classList.toggle('open', isOpen);
+      menuBtn.setAttribute('aria-expanded', String(isOpen));
     });
-    document.querySelectorAll('.hero-tag, .system-status, .status-badge, p, span').forEach(el => {
-        if (el.children.length === 0 && /C(?:MD|DB)_ARCHIVE_\d{4}/i.test(el.textContent)) {
-            el.textContent = el.textContent.replace(/C(?:MD|DB)_ARCHIVE_\d{4}/gi, 'CDB_ARCHIVE_' + currentYear);
-        }
+    mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+    document.addEventListener('click', (e) => {
+      if (mainNav.classList.contains('open') && !mainNav.contains(e.target) && !menuBtn.contains(e.target)) {
+        closeMenu();
+      }
     });
+  }
 
-    // 2. Project Modal (Split View: Text Left, Image Carousel Right, Close via [X], ESC, or Backdrop)
-    const modal = document.getElementById('project-modal');
-    const modalTitle = document.getElementById('modal-title');
-    const modalTag = document.getElementById('modal-tag');
-    const modalDesc = document.getElementById('modal-desc');
-    const mainImg = document.getElementById('carousel-main-img');
-    const counterEl = document.getElementById('carousel-counter');
-    const thumbsEl = document.getElementById('carousel-thumbs');
-    const prevBtn = document.getElementById('carousel-prev');
-    const nextBtn = document.getElementById('carousel-next');
-    const closeBtn = document.getElementById('modal-close');
+  // Project Dossier Modal
+  const modal = document.getElementById('project-modal');
+  const modalWindow = document.getElementById('modal-window') || (modal && modal.querySelector('.modal-window'));
+  const modalTrack = document.getElementById('modal-content-track') || (modal && modal.querySelector('.modal-split-layout'));
+  const modalTitle = document.getElementById('modal-title');
+  const modalTag = document.getElementById('modal-tag');
+  const modalDesc = document.getElementById('modal-desc');
+  const modalLinks = document.getElementById('modal-links');
+  const dossierPosEl = document.getElementById('dossier-position');
+  const dossierPrevBtn = document.getElementById('dossier-prev');
+  const dossierNextBtn = document.getElementById('dossier-next');
+  const dossierPrevSide = document.getElementById('dossier-prev-side');
+  const dossierNextSide = document.getElementById('dossier-next-side');
+  const dossierPrevTitle = document.getElementById('dossier-prev-title');
+  const dossierNextTitle = document.getElementById('dossier-next-title');
+  const carouselStage = document.getElementById('carousel-stage') || (modal && modal.querySelector('.carousel-stage'));
+  const counterEl = document.getElementById('carousel-counter');
+  const thumbsEl = document.getElementById('carousel-thumbs');
+  const prevBtn = document.getElementById('carousel-prev');
+  const nextBtn = document.getElementById('carousel-next');
+  const closeBtn = document.getElementById('modal-close');
 
-    let currentImages = [];
-    let currentIndex = 0;
+  const cardNodes = Array.from(document.querySelectorAll('.project-card'));
+  const dossierOrder = cardNodes
+    .map(card => card.getAttribute('data-project'))
+    .filter(slug => slug && PROJECT_DOSSIERS[slug]);
 
-    function renderSlide() {
-        if (!currentImages.length || !mainImg) return;
-        mainImg.src = currentImages[currentIndex];
-        if (counterEl) counterEl.textContent = (currentIndex + 1) + ' / ' + currentImages.length;
-        if (thumbsEl) {
-            thumbsEl.innerHTML = currentImages.map((src, idx) =>
-                '<img src="' + src + '" class="carousel-thumb ' + (idx === currentIndex ? 'active' : '') + '" data-idx="' + idx + '" alt="Slide ' + (idx + 1) + '">'
-            ).join('');
-            thumbsEl.querySelectorAll('.carousel-thumb').forEach(th => {
-                th.addEventListener('click', (e) => {
-                    e.stopPropagation();
-                    currentIndex = parseInt(th.dataset.idx, 10) || 0;
-                    renderSlide();
-                });
-            });
-        }
+  let activeDossierIndex = 0;
+  let currentMedia = [];
+  let currentMediaIndex = 0;
+  let isAnimatingClose = false;
+  let isSwitchingDossier = false;
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&')
+      .replace(/</g, '<')
+      .replace(/>/g, '>')
+      .replace(/"/g, '"');
+  }
+
+  function setGenieOriginFromCard(cardEl) {
+    if (!modalWindow) return;
+    if (!cardEl) {
+      modalWindow.style.setProperty('--genie-x', '0px');
+      modalWindow.style.setProperty('--genie-y', '90px');
+      modalWindow.style.setProperty('--genie-skew', '-6deg');
+      return;
+    }
+    const rect = cardEl.getBoundingClientRect();
+    const dx = (rect.left + rect.width / 2) - (window.innerWidth / 2);
+    const dy = (rect.top + rect.height / 2) - (window.innerHeight / 2);
+    const clampedX = Math.max(-window.innerWidth * 0.45, Math.min(window.innerWidth * 0.45, dx));
+    const clampedY = Math.max(-window.innerHeight * 0.45, Math.min(window.innerHeight * 0.45, dy));
+    const skew = clampedX >= 0 ? '-7deg' : '7deg';
+    modalWindow.style.setProperty('--genie-x', Math.round(clampedX) + 'px');
+    modalWindow.style.setProperty('--genie-y', Math.round(clampedY) + 'px');
+    modalWindow.style.setProperty('--genie-skew', skew);
+  }
+
+  function buildMediaList(data) {
+    const items = [];
+    if (Array.isArray(data.images)) {
+      data.images.forEach(src => items.push({ type: 'image', src }));
+    }
+    if (data.video) items.push(data.video);
+    if (!items.length) items.push({ type: 'image', src: 'assets/images/site_header_logo-01.jpg' });
+    return items;
+  }
+
+  function renderSlide() {
+    if (!currentMedia.length || !carouselStage) return;
+    const item = currentMedia[currentMediaIndex];
+    if (item.type === 'iframe') {
+      carouselStage.innerHTML = `<iframe src="${escapeHtml(item.src)}" title="Project video" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>`;
+    } else if (item.type === 'video') {
+      carouselStage.innerHTML = `<video src="${escapeHtml(item.src)}" controls playsinline preload="metadata"></video>`;
+    } else {
+      carouselStage.innerHTML = `<img id="carousel-main-img" src="${escapeHtml(item.src)}" alt="Project slide ${currentMediaIndex + 1}">`;
     }
 
-    function openProjectModal(slug) {
-        const data = PROJECT_DOSSIERS[slug];
-        if (!data || !modal) return;
-        if (modalTitle) modalTitle.textContent = data.title;
-        if (modalTag) modalTag.textContent = data.tag;
-        if (modalDesc) {
-            const paragraphs = String(data.desc || '').split(/\n\n+/);
-            modalDesc.innerHTML = paragraphs.map(p => '<p>' + p + '</p>').join('');
+    if (counterEl) counterEl.textContent = `${currentMediaIndex + 1} / ${currentMedia.length}`;
+    const controls = document.querySelector('.carousel-controls');
+    if (controls) controls.style.visibility = currentMedia.length > 1 ? 'visible' : 'hidden';
+
+    if (thumbsEl) {
+      if (currentMedia.length <= 1) {
+        thumbsEl.innerHTML = '';
+        return;
+      }
+      thumbsEl.innerHTML = currentMedia.map((media, idx) => {
+        const activeCls = idx === currentMediaIndex ? ' active' : '';
+        if (media.type === 'video' || media.type === 'iframe') {
+          return `<div class="carousel-thumb carousel-thumb-video${activeCls}" data-idx="${idx}" title="Video">▶</div>`;
         }
-        currentImages = Array.isArray(data.images) && data.images.length ? data.images : ['assets/images/site_header_logo-01.jpg'];
-        currentIndex = 0;
+        return `<img src="${escapeHtml(media.src)}" class="carousel-thumb${activeCls}" data-idx="${idx}" alt="Slide ${idx + 1}">`;
+      }).join('');
+      thumbsEl.querySelectorAll('.carousel-thumb').forEach(th => {
+        th.addEventListener('click', (e) => {
+          e.stopPropagation();
+          currentMediaIndex = parseInt(th.dataset.idx, 10) || 0;
+          renderSlide();
+        });
+      });
+    }
+  }
+
+  function populateDossier(slug) {
+    const data = PROJECT_DOSSIERS[slug];
+    if (!data) return;
+
+    if (modalTitle) modalTitle.textContent = data.title;
+    if (modalTag) modalTag.textContent = data.tag;
+
+    if (modalDesc) {
+      if (Array.isArray(data.sections) && data.sections.length) {
+        modalDesc.innerHTML = data.sections.map(sec => {
+          const paras = String(sec.body || '').split(/\n\n+/).map(p => `<p>${escapeHtml(p)}</p>`).join('');
+          const h = sec.heading ? `<h3 class="dossier-section-heading">${escapeHtml(sec.heading)}</h3>` : '';
+          return h + paras;
+        }).join('');
+      } else {
+        const paras = String(data.desc || '').split(/\n\n+/);
+        modalDesc.innerHTML = paras.map(p => `<p>${escapeHtml(p)}</p>`).join('');
+      }
+    }
+
+    if (modalLinks) {
+      if (Array.isArray(data.links) && data.links.length) {
+        modalLinks.innerHTML = data.links.map(l =>
+          `<a href="${escapeHtml(l.url)}" target="_blank" rel="noopener" class="dossier-ext-btn">${escapeHtml(l.label)}</a>`
+        ).join('');
+      } else {
+        modalLinks.innerHTML = '';
+      }
+    }
+
+    currentMedia = buildMediaList(data);
+    currentMediaIndex = 0;
+    renderSlide();
+
+    const total = dossierOrder.length;
+    const prevIdx = (activeDossierIndex - 1 + total) % total;
+    const nextIdx = (activeDossierIndex + 1) % total;
+    if (dossierPosEl) {
+      dossierPosEl.textContent = `DOSSIER ${String(activeDossierIndex + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+    }
+    if (dossierPrevTitle) dossierPrevTitle.textContent = PROJECT_DOSSIERS[dossierOrder[prevIdx]].title;
+    if (dossierNextTitle) dossierNextTitle.textContent = PROJECT_DOSSIERS[dossierOrder[nextIdx]].title;
+    if (modalTrack) modalTrack.scrollTop = 0;
+  }
+
+  function openProjectModal(slug, originCard) {
+    const idx = dossierOrder.indexOf(slug);
+    if (idx === -1 || !modal || !modalWindow) return;
+    isAnimatingClose = false;
+    activeDossierIndex = idx;
+    populateDossier(slug);
+
+    setGenieOriginFromCard(originCard || cardNodes[idx]);
+    modalWindow.classList.remove('genie-out', 'genie-in');
+    modal.classList.remove('closing');
+    void modalWindow.offsetWidth;
+    modal.classList.add('active');
+    modalWindow.classList.add('genie-in');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeProjectModal() {
+    if (!modal || !modalWindow || !modal.classList.contains('active') || isAnimatingClose) return;
+    isAnimatingClose = true;
+    setGenieOriginFromCard(cardNodes[activeDossierIndex]);
+    modalWindow.classList.remove('genie-in');
+    void modalWindow.offsetWidth;
+    modalWindow.classList.add('genie-out');
+    modal.classList.add('closing');
+
+    setTimeout(() => {
+      modal.classList.remove('active', 'closing');
+      modalWindow.classList.remove('genie-out');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (carouselStage) carouselStage.innerHTML = '';
+      isAnimatingClose = false;
+    }, 340);
+  }
+
+  function switchDossier(direction) {
+    if (isSwitchingDossier || !dossierOrder.length || !modalTrack) return;
+    isSwitchingDossier = true;
+    const outClass = direction > 0 ? 'switching-next' : 'switching-prev';
+    const inOffset = direction > 0 ? '28px' : '-28px';
+
+    modalTrack.classList.add(outClass);
+    setTimeout(() => {
+      activeDossierIndex = (activeDossierIndex + direction + dossierOrder.length) % dossierOrder.length;
+      populateDossier(dossierOrder[activeDossierIndex]);
+
+      modalTrack.style.transition = 'none';
+      modalTrack.classList.remove(outClass);
+      modalTrack.style.opacity = '0';
+      modalTrack.style.transform = `translateX(${inOffset})`;
+      void modalTrack.offsetWidth;
+
+      modalTrack.style.transition = 'opacity 0.26s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1)';
+      modalTrack.style.opacity = '1';
+      modalTrack.style.transform = 'translateX(0)';
+
+      setTimeout(() => {
+        modalTrack.style.transition = '';
+        modalTrack.style.opacity = '';
+        modalTrack.style.transform = '';
+        isSwitchingDossier = false;
+      }, 300);
+    }, 180);
+  }
+
+  cardNodes.forEach(card => {
+    card.addEventListener('click', (e) => {
+      e.preventDefault();
+      const slug = card.getAttribute('data-project');
+      if (slug) openProjectModal(slug, card);
+    });
+  });
+
+  if (prevBtn) {
+    prevBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!currentMedia.length) return;
+      currentMediaIndex = (currentMediaIndex - 1 + currentMedia.length) % currentMedia.length;
+      renderSlide();
+    });
+  }
+  if (nextBtn) {
+    nextBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!currentMedia.length) return;
+      currentMediaIndex = (currentMediaIndex + 1) % currentMedia.length;
+      renderSlide();
+    });
+  }
+
+  [dossierPrevBtn, dossierPrevSide].forEach(btn => {
+    if (btn) btn.addEventListener('click', (e) => { e.stopPropagation(); switchDossier(-1); });
+  });
+  [dossierNextBtn, dossierNextSide].forEach(btn => {
+    if (btn) btn.addEventListener('click', (e) => { e.stopPropagation(); switchDossier(1); });
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeProjectModal);
+  if (modal) {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeProjectModal();
+    });
+  }
+
+  if (modalWindow) {
+    let touchStartX = 0;
+    let touchStartY = 0;
+    let startedInCarousel = false;
+
+    modalWindow.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1) return;
+      touchStartX = e.touches[0].clientX;
+      touchStartY = e.touches[0].clientY;
+      startedInCarousel = Boolean(carouselStage && carouselStage.contains(e.target));
+    }, { passive: true });
+
+    modalWindow.addEventListener('touchend', (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy) * 1.35) return;
+
+      if (startedInCarousel && currentMedia.length > 1) {
+        currentMediaIndex = dx < 0
+          ? (currentMediaIndex + 1) % currentMedia.length
+          : (currentMediaIndex - 1 + currentMedia.length) % currentMedia.length;
         renderSlide();
-        modal.classList.add('active');
-        modal.setAttribute('aria-hidden', 'false');
-        document.body.style.overflow = 'hidden';
-    }
+      } else {
+        switchDossier(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  }
 
-    function closeProjectModal() {
-        if (!modal) return;
-        modal.classList.remove('active');
-        modal.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
+  document.addEventListener('keydown', (e) => {
+    if (!modal || !modal.classList.contains('active')) return;
+    if (e.key === 'Escape') closeProjectModal();
+    if (e.key === 'ArrowLeft') {
+      if (e.shiftKey || currentMedia.length <= 1) switchDossier(-1);
+      else if (prevBtn) prevBtn.click();
     }
+    if (e.key === 'ArrowRight') {
+      if (e.shiftKey || currentMedia.length <= 1) switchDossier(1);
+      else if (nextBtn) nextBtn.click();
+    }
+  });
 
-    document.querySelectorAll('.project-card').forEach(card => {
-        card.addEventListener('click', (e) => {
-            e.preventDefault();
-            const slug = card.getAttribute('data-project');
-            if (slug) openProjectModal(slug);
+  // Interactive Homelab Frame Diagram
+  const readout = document.getElementById('hl-node-readout');
+  document.querySelectorAll('.hl-node-box').forEach(box => {
+    const activateBox = () => {
+      document.querySelectorAll('.hl-node-box').forEach(b => b.classList.remove('active'));
+      box.classList.add('active');
+      if (readout) readout.textContent = '> ' + (box.getAttribute('data-info') || '');
+    };
+    box.addEventListener('mouseenter', activateBox);
+    box.addEventListener('click', activateBox);
+  });
+
+  // Contact Form (FormSubmit AJAX -> casper.debruyn@hotmail.com)
+  const form = document.getElementById('transmission-form');
+  const formSuccess = document.getElementById('form-success');
+  const formError = document.getElementById('form-error');
+  const submitBtn = document.getElementById('submit-btn');
+  const sendAnotherBtn = document.getElementById('send-another-btn');
+
+  if (form) {
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (formError) {
+        formError.classList.remove('visible');
+        formError.textContent = '';
+      }
+
+      const nameVal = (form.querySelector('#name')?.value || '').trim();
+      const emailVal = (form.querySelector('#email')?.value || '').trim();
+      const msgVal = (form.querySelector('#message')?.value || '').trim();
+      const honeyVal = (form.querySelector('[name="_honey"]')?.value || '').trim();
+      if (honeyVal) return;
+
+      const subjectText = `Contact Request Portfolio : ${nameVal || 'Visitor'}`;
+      const subjInput = document.getElementById('form-subject');
+      if (subjInput) subjInput.value = subjectText;
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'TRANSMITTING...';
+      }
+
+      try {
+        const resp = await fetch('https://formsubmit.co/ajax/casper.debruyn@hotmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            name: nameVal,
+            email: emailVal,
+            message: msgVal,
+            _subject: subjectText,
+            _template: 'table',
+            _captcha: 'false',
+            _replyto: emailVal
+          })
         });
-    });
-
-    if (prevBtn) {
-        prevBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            if (!currentImages.length) return;
-            currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
-            renderSlide();
-        });
-    }
-    if (nextBtn) {
-        nextBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            if (!currentImages.length) return;
-            currentIndex = (currentIndex + 1) % currentImages.length;
-            renderSlide();
-        });
-    }
-    if (closeBtn) closeBtn.addEventListener('click', closeProjectModal);
-    if (modal) {
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) closeProjectModal();
-        });
-    }
-    document.addEventListener('keydown', (e) => {
-        if (!modal || !modal.classList.contains('active')) return;
-        if (e.key === 'Escape') closeProjectModal();
-        if (e.key === 'ArrowLeft' && prevBtn) prevBtn.click();
-        if (e.key === 'ArrowRight' && nextBtn) nextBtn.click();
-    });
-
-    // 3. Interactive Homelab Frame Diagram (hover/click node readout)
-    const readout = document.getElementById('hl-node-readout');
-    document.querySelectorAll('.hl-node-box').forEach(box => {
-        const activateBox = () => {
-            document.querySelectorAll('.hl-node-box').forEach(b => b.classList.remove('active'));
-            box.classList.add('active');
-            if (readout) readout.textContent = '> ' + (box.getAttribute('data-info') || '');
-        };
-        box.addEventListener('mouseenter', activateBox);
-        box.addEventListener('click', activateBox);
-    });
-
-    // 4. Realistisch Moederbord-Patroon (100% NAADLOOS doorlopend + kleiner zaklampje van 150px)
-    let canvas = document.getElementById('pcb-canvas');
-    if (!canvas) {
-        canvas = document.createElement('canvas');
-        canvas.id = 'pcb-canvas';
-        document.body.prepend(canvas);
-    }
-    const ctx = canvas.getContext('2d');
-    let mouseX = -1000, mouseY = -1000;
-    let targetX = -1000, targetY = -1000;
-
-    const tileSize = 360;
-    const pcbTile = document.createElement('canvas');
-    pcbTile.width = tileSize;
-    pcbTile.height = tileSize;
-    const tCtx = pcbTile.getContext('2d');
-
-    // Helper die elk element op alle 9 wrap-around posities tekent zodat er NOOIT een naad of afgesneden lijn tussen tegels zit!
-    function drawSeamless(fn) {
-        for (let ox = -tileSize; ox <= tileSize; ox += tileSize) {
-            for (let oy = -tileSize; oy <= tileSize; oy += tileSize) {
-                tCtx.save();
-                tCtx.translate(ox, oy);
-                fn();
-                tCtx.restore();
-            }
+        const data = await resp.json().catch(() => ({}));
+        if (resp.ok && (data.success === 'true' || data.success === true || !data.error)) {
+          form.style.display = 'none';
+          if (formSuccess) formSuccess.classList.add('visible');
+          form.reset();
+        } else {
+          throw new Error(data.message || 'Endpoint rejected transmission');
         }
+      } catch (err) {
+        if (formError) {
+          formError.innerHTML = `Transmission failed (${escapeHtml(err.message)}). Note: FormSubmit requires the live GitHub Pages URL, or email directly at <a href="mailto:casper.debruyn@hotmail.com?subject=${encodeURIComponent(subjectText)}">casper.debruyn@hotmail.com</a>.`;
+          formError.classList.add('visible');
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'EXECUTE TRANSMISSION';
+        }
+      }
+    });
+  }
+
+  if (sendAnotherBtn && form && formSuccess) {
+    sendAnotherBtn.addEventListener('click', () => {
+      formSuccess.classList.remove('visible');
+      form.style.display = 'grid';
+    });
+  }
+
+  // Seamless Motherboard Pattern & Cursor Flashlight
+  let canvas = document.getElementById('pcb-canvas');
+  if (!canvas) {
+    canvas = document.createElement('canvas');
+    canvas.id = 'pcb-canvas';
+    document.body.prepend(canvas);
+  }
+  const ctx = canvas.getContext('2d');
+  let mouseX = -1000, mouseY = -1000;
+  let targetX = -1000, targetY = -1000;
+
+  const tileSize = 360;
+  const pcbTile = document.createElement('canvas');
+  pcbTile.width = tileSize;
+  pcbTile.height = tileSize;
+  const tCtx = pcbTile.getContext('2d');
+
+  function drawSeamless(fn) {
+    for (let ox = -tileSize; ox <= tileSize; ox += tileSize) {
+      for (let oy = -tileSize; oy <= tileSize; oy += tileSize) {
+        tCtx.save();
+        tCtx.translate(ox, oy);
+        fn();
+        tCtx.restore();
+      }
     }
+  }
 
-    function drawSolderPin(px, py, radius) {
-        tCtx.fillStyle = '#C88A3E';
+  function drawSolderPin(px, py, radius) {
+    tCtx.fillStyle = '#C88A3E';
+    tCtx.beginPath();
+    tCtx.arc(px, py, radius + 2.0, 0, Math.PI * 2);
+    tCtx.fill();
+
+    tCtx.fillStyle = '#18120C';
+    tCtx.beginPath();
+    tCtx.arc(px, py, radius + 0.7, 0, Math.PI * 2);
+    tCtx.fill();
+
+    const pinGrad = tCtx.createRadialGradient(px - radius * 0.35, py - radius * 0.35, 0.4, px, py, radius);
+    pinGrad.addColorStop(0, '#FFFDF8');
+    pinGrad.addColorStop(0.35, '#DCD6C8');
+    pinGrad.addColorStop(0.75, '#7C7262');
+    pinGrad.addColorStop(1, '#2A231B');
+    tCtx.fillStyle = pinGrad;
+    tCtx.beginPath();
+    tCtx.arc(px, py, radius, 0, Math.PI * 2);
+    tCtx.fill();
+  }
+
+  function buildMotherboardTile() {
+    tCtx.fillStyle = '#120E0A';
+    tCtx.fillRect(0, 0, tileSize, tileSize);
+    tCtx.lineCap = 'round';
+    tCtx.lineJoin = 'round';
+
+    drawSeamless(() => {
+      tCtx.strokeStyle = '#A67032';
+      tCtx.lineWidth = 1.9;
+      for (let i = 0; i < 12; i++) {
+        const off = i * 6.5;
         tCtx.beginPath();
-        tCtx.arc(px, py, radius + 2.0, 0, Math.PI * 2);
-        tCtx.fill();
+        tCtx.moveTo(off, 0);
+        tCtx.lineTo(off + 90, 90);
+        tCtx.lineTo(off + 90, 150);
+        tCtx.lineTo(off + 210, 270);
+        tCtx.lineTo(off + 270, 270);
+        tCtx.lineTo(off + 360, 360);
+        tCtx.stroke();
+      }
 
-        tCtx.fillStyle = '#18120C';
+      tCtx.strokeStyle = '#C4883E';
+      tCtx.lineWidth = 1.35;
+      for (let i = 0; i < 16; i++) {
+        const d = i * 4.5;
         tCtx.beginPath();
-        tCtx.arc(px, py, radius + 0.7, 0, Math.PI * 2);
-        tCtx.fill();
+        tCtx.moveTo(175 + d, 0);
+        tCtx.lineTo(235 + d, 60);
+        tCtx.lineTo(235 + d, 110);
+        tCtx.lineTo(365 + d, 240);
+        tCtx.lineTo(415 + d, 240);
+        tCtx.lineTo(535 + d, 360);
+        tCtx.stroke();
+      }
 
-        const pinGrad = tCtx.createRadialGradient(px - radius * 0.35, py - radius * 0.35, 0.4, px, py, radius);
-        pinGrad.addColorStop(0, '#FFFDF8');
-        pinGrad.addColorStop(0.35, '#DCD6C8');
-        pinGrad.addColorStop(0.75, '#7C7262');
-        pinGrad.addColorStop(1, '#2A231B');
-        tCtx.fillStyle = pinGrad;
+      tCtx.strokeStyle = '#8F5E28';
+      tCtx.lineWidth = 1.5;
+      for (let i = 0; i < 8; i++) {
+        const s = i * 7;
         tCtx.beginPath();
-        tCtx.arc(px, py, radius, 0, Math.PI * 2);
-        tCtx.fill();
-    }
+        tCtx.moveTo(15 + s, 195);
+        tCtx.lineTo(55 + s, 235);
+        tCtx.lineTo(135 + s, 235);
+        tCtx.lineTo(185 + s, 285);
+        tCtx.stroke();
+      }
 
-    function buildMotherboardTile() {
+      for (let row = 0; row < 4; row++) {
+        for (let col = 0; col < 7; col++) {
+          drawSolderPin(58 + col * 14 + row * 9, 105 + col * 11 - row * 11, 4.0);
+        }
+      }
+      for (let row = 0; row < 3; row++) {
+        for (let col = 0; col < 8; col++) {
+          drawSolderPin(212 + col * 14 + row * 9, 248 + col * 11 - row * 11, 3.8);
+        }
+      }
+      for (let row = 0; row < 2; row++) {
+        for (let col = 0; col < 6; col++) {
+          drawSolderPin(310 + col * 13 + row * 8, 45 + col * 10 - row * 10, 3.6);
+        }
+      }
+
+      const vias = [
+        [90, 90], [103, 90], [116, 90], [129, 90],
+        [210, 270], [223, 270], [236, 270],
+        [235, 110], [248, 110], [261, 110],
+        [55, 235], [135, 235], [185, 285]
+      ];
+      for (let v = 0; v < vias.length; v++) {
+        tCtx.fillStyle = '#D6994A';
+        tCtx.beginPath();
+        tCtx.arc(vias[v][0], vias[v][1], 2.8, 0, Math.PI * 2);
+        tCtx.fill();
         tCtx.fillStyle = '#120E0A';
-        tCtx.fillRect(0, 0, tileSize, tileSize);
-
-        tCtx.lineCap = 'round';
-        tCtx.lineJoin = 'round';
-
-        // 1. Doorlopende diagonale hoofd-busbanen die exact op (x + 360, y + 360) op zichzelf aansluiten!
-        drawSeamless(() => {
-            tCtx.strokeStyle = '#A67032';
-            tCtx.lineWidth = 1.9;
-            for (let i = 0; i < 12; i++) {
-                const off = i * 6.5;
-                tCtx.beginPath();
-                // Start op (off, 0) en eindig exact op (off + 360, 360) zodat elke lijn 100% naadloos doorloopt in de volgende tegel!
-                tCtx.moveTo(off, 0);
-                tCtx.lineTo(off + 90, 90);
-                tCtx.lineTo(off + 90, 150);
-                tCtx.lineTo(off + 210, 270);
-                tCtx.lineTo(off + 270, 270);
-                tCtx.lineTo(off + 360, 360);
-                tCtx.stroke();
-            }
-
-            // 2. Tweede parallelle bus-bundel (fijne dicht op elkaar liggende gouden sporen die ook exact op +360 aansluiten)
-            tCtx.strokeStyle = '#C4883E';
-            tCtx.lineWidth = 1.35;
-            for (let i = 0; i < 16; i++) {
-                const d = i * 4.5;
-                tCtx.beginPath();
-                tCtx.moveTo(175 + d, 0);
-                tCtx.lineTo(235 + d, 60);
-                tCtx.lineTo(235 + d, 110);
-                tCtx.lineTo(365 + d, 240);
-                tCtx.lineTo(415 + d, 240);
-                tCtx.lineTo(535 + d, 360);
-                tCtx.stroke();
-            }
-
-            // 3. Dwars-sporen & 45-graden aftakkingen tussen de bussen
-            tCtx.strokeStyle = '#8F5E28';
-            tCtx.lineWidth = 1.5;
-            for (let i = 0; i < 8; i++) {
-                const s = i * 7;
-                tCtx.beginPath();
-                tCtx.moveTo(15 + s, 195);
-                tCtx.lineTo(55 + s, 235);
-                tCtx.lineTo(135 + s, 235);
-                tCtx.lineTo(185 + s, 285);
-                tCtx.stroke();
-            }
-
-            // 4. Cluster A: Schuine rijen glanzende 3D soldeer-pinnen (zoals op de moederbord-foto)
-            for (let row = 0; row < 4; row++) {
-                for (let col = 0; col < 7; col++) {
-                    const px = 58 + col * 14 + row * 9;
-                    const py = 105 + col * 11 - row * 11;
-                    drawSolderPin(px, py, 4.0);
-                }
-            }
-
-            // 5. Cluster B: Tweede IC soldeer-pinnen matrix
-            for (let row = 0; row < 3; row++) {
-                for (let col = 0; col < 8; col++) {
-                    const px = 212 + col * 14 + row * 9;
-                    const py = 248 + col * 11 - row * 11;
-                    drawSolderPin(px, py, 3.8);
-                }
-            }
-
-            // 6. Cluster C: Derde kleinere pin-header op de overgang
-            for (let row = 0; row < 2; row++) {
-                for (let col = 0; col < 6; col++) {
-                    const px = 310 + col * 13 + row * 8;
-                    const py = 45 + col * 10 - row * 10;
-                    drawSolderPin(px, py, 3.6);
-                }
-            }
-
-            // 7. Goud/koperen micro-vias langs de knikpunten
-            const vias = [
-                [90, 90], [103, 90], [116, 90], [129, 90],
-                [210, 270], [223, 270], [236, 270],
-                [235, 110], [248, 110], [261, 110],
-                [55, 235], [135, 235], [185, 285]
-            ];
-            for (let v = 0; v < vias.length; v++) {
-                tCtx.fillStyle = '#D6994A';
-                tCtx.beginPath();
-                tCtx.arc(vias[v][0], vias[v][1], 2.8, 0, Math.PI * 2);
-                tCtx.fill();
-                tCtx.fillStyle = '#120E0A';
-                tCtx.beginPath();
-                tCtx.arc(vias[v][0], vias[v][1], 1.2, 0, Math.PI * 2);
-                tCtx.fill();
-            }
-        });
-    }
-    buildMotherboardTile();
-
-    let pcbPattern = null;
-    function resizeCanvas() {
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        pcbPattern = ctx.createPattern(pcbTile, 'repeat');
-    }
-    resizeCanvas();
-    window.addEventListener('resize', resizeCanvas);
-
-    window.addEventListener('mousemove', (e) => {
-        targetX = e.clientX;
-        targetY = e.clientY;
+        tCtx.beginPath();
+        tCtx.arc(vias[v][0], vias[v][1], 1.2, 0, Math.PI * 2);
+        tCtx.fill();
+      }
     });
+  }
+  buildMotherboardTile();
 
-    function drawPcbFlashlight() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        mouseX += (targetX - mouseX) * 0.24;
-        mouseY += (targetY - mouseY) * 0.24;
+  let pcbPattern = null;
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    pcbPattern = ctx.createPattern(pcbTile, 'repeat');
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
 
-        if (mouseX > -500 && mouseY > -500 && pcbPattern) {
-            // Kleiner, compacter zaklampje (150px straal i.p.v. 260px)
-            const flashlightRadius = 150;
+  window.addEventListener('mousemove', (e) => {
+    targetX = e.clientX;
+    targetY = e.clientY;
+  });
 
-            ctx.save();
-            ctx.beginPath();
-            ctx.arc(mouseX, mouseY, flashlightRadius, 0, Math.PI * 2);
-            ctx.clip();
+  function drawPcbFlashlight() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    mouseX += (targetX - mouseX) * 0.24;
+    mouseY += (targetY - mouseY) * 0.24;
 
-            ctx.fillStyle = pcbPattern;
-            ctx.fillRect(mouseX - flashlightRadius, mouseY - flashlightRadius, flashlightRadius * 2, flashlightRadius * 2);
+    if (mouseX > -500 && mouseY > -500 && pcbPattern) {
+      const flashlightRadius = 150;
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(mouseX, mouseY, flashlightRadius, 0, Math.PI * 2);
+      ctx.clip();
 
-            const fadeGrad = ctx.createRadialGradient(mouseX, mouseY, 10, mouseX, mouseY, flashlightRadius);
-            fadeGrad.addColorStop(0, 'rgba(22, 20, 18, 0.04)');
-            fadeGrad.addColorStop(0.42, 'rgba(22, 20, 18, 0.32)');
-            fadeGrad.addColorStop(0.75, 'rgba(22, 20, 18, 0.82)');
-            fadeGrad.addColorStop(1, 'rgba(22, 20, 18, 1.0)');
-            ctx.fillStyle = fadeGrad;
-            ctx.fillRect(mouseX - flashlightRadius, mouseY - flashlightRadius, flashlightRadius * 2, flashlightRadius * 2);
+      ctx.fillStyle = pcbPattern;
+      ctx.fillRect(mouseX - flashlightRadius, mouseY - flashlightRadius, flashlightRadius * 2, flashlightRadius * 2);
 
-            ctx.restore();
-        }
-        requestAnimationFrame(drawPcbFlashlight);
+      const fadeGrad = ctx.createRadialGradient(mouseX, mouseY, 10, mouseX, mouseY, flashlightRadius);
+      fadeGrad.addColorStop(0, 'rgba(22, 20, 18, 0.04)');
+      fadeGrad.addColorStop(0.42, 'rgba(22, 20, 18, 0.32)');
+      fadeGrad.addColorStop(0.75, 'rgba(22, 20, 18, 0.82)');
+      fadeGrad.addColorStop(1, 'rgba(22, 20, 18, 1.0)');
+      ctx.fillStyle = fadeGrad;
+      ctx.fillRect(mouseX - flashlightRadius, mouseY - flashlightRadius, flashlightRadius * 2, flashlightRadius * 2);
+      ctx.restore();
     }
     requestAnimationFrame(drawPcbFlashlight);
+  }
+  requestAnimationFrame(drawPcbFlashlight);
 });

@@ -765,22 +765,26 @@ document.addEventListener('DOMContentLoaded', () => {
         submitBtn.textContent = 'TRANSMITTING...';
       }
 
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 12000);
       try {
-        const resp = await fetch('https://formsubmit.co/ajax/casper.debruyn@hotmail.com', {
+        const resp = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          signal: controller.signal,
           body: JSON.stringify({
+            access_key: 'e53377c0-76f3-49e5-9b57-7cb15199d631',
+            subject: subjectText,
+            from_name: nameVal || 'Portfolio Visitor',
             name: nameVal,
             email: emailVal,
+            replyto: emailVal,
             message: msgVal,
-            _subject: subjectText,
-            _template: 'table',
-            _captcha: 'false',
-            _replyto: emailVal
+            botcheck: ''
           })
         });
         const data = await resp.json().catch(() => ({}));
-        if (resp.ok && (data.success === 'true' || data.success === true || !data.error)) {
+        if (resp.ok && data.success) {
           form.style.display = 'none';
           if (formSuccess) formSuccess.classList.add('visible');
           form.reset();
@@ -788,10 +792,13 @@ document.addEventListener('DOMContentLoaded', () => {
           throw new Error(data.message || 'Endpoint rejected transmission');
         }
       } catch (err) {
+        const errMsg = err.name === 'AbortError' ? 'Request timed out' : err.message;
         if (formError) {
-          formError.innerHTML = `Transmission failed (${escapeHtml(err.message)}). Note: FormSubmit requires the live GitHub Pages URL, or email directly at <a href="mailto:casper.debruyn@hotmail.com?subject=${encodeURIComponent(subjectText)}">casper.debruyn@hotmail.com</a>.`;
+          formError.innerHTML = `Transmission failed (${escapeHtml(errMsg)}). You can email directly at <a href="mailto:casper.debruyn@hotmail.com?subject=${encodeURIComponent(subjectText)}">casper.debruyn@hotmail.com</a>.`;
           formError.classList.add('visible');
         }
+      } finally {
+        clearTimeout(timeoutId);
       } finally {
         if (submitBtn) {
           submitBtn.disabled = false;
